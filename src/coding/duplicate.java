@@ -15,3 +15,5 @@ public class duplicate {
 		}
 	}
 }
+
+//remember : if it is need to store the duplicate, use hashmap otherwise use hashset
